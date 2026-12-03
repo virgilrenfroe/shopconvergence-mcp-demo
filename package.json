@@ -1,0 +1,42 @@
+{
+  "name": "shopconvergence-mcp-demo",
+  "version": "0.1.0",
+  "description": "Read-only MCP server over a fictional contractor shop. A ShopConvergence demo of tool design, least privilege and evals.",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node scripts/run-tests.mjs",
+    "start:stdio": "node dist/stdio.js",
+    "start:http": "node dist/http-main.js",
+    "smoke": "node scripts/smoke-dist.mjs"
+  },
+  "author": "Virgil Renfroe",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/virgilrenfroe/shopconvergence-mcp-demo.git"
+  },
+  "homepage": "https://shopconvergence.com/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "demo",
+    "read-only"
+  ],
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}
